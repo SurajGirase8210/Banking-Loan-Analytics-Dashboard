@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Large datasets
+Dataset/application_train.csv
+Dataset/application_train_clean.csv
+Dataset/bureau.csv
+Dataset/bureau_balance.csv
+Dataset/previous_application.csv
+Dataset/installments_payments.csv
+Dataset/banking_loan_analytics_final.csv
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
